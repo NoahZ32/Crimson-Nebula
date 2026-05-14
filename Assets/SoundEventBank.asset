@@ -1,0 +1,236 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5db694f3218042f43bb477608f667b55, type: 3}
+  m_Name: SoundEventBank
+  m_EditorClassIdentifier: Assembly-CSharp::SoundEventBank
+  playerFootstep:
+    clips:
+    - {fileID: 8300000, guid: 56e6353887f7c894bb6ed94bbbb82426, type: 3}
+    - {fileID: 8300000, guid: 1f800c10872b4e54fad8cb6d7f4068ba, type: 3}
+    - {fileID: 8300000, guid: 4ba2d9af5e9b3a144ab86549394ddfc9, type: 3}
+    - {fileID: 8300000, guid: 46b55f3a20a534c4f899382df5491791, type: 3}
+    volume: 0
+    pitchMin: 0.92
+    pitchMax: 1.08
+  playerHit:
+    clips:
+    - {fileID: 8300000, guid: 79191bde9725b534ea44f727072e08e6, type: 3}
+    - {fileID: 8300000, guid: 5c3ecd68f5f3e97449b5b26e10caa45e, type: 3}
+    - {fileID: 8300000, guid: d1e4c1cf52453dc42942afe159df4910, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  playerDeath:
+    clips:
+    - {fileID: 8300000, guid: f6101a6f510888b48bbb09e4a3e371e6, type: 3}
+    - {fileID: 8300000, guid: 6c8c4659b89f2734eba8299bbffad9bc, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  playerHeartbeat:
+    clips:
+    - {fileID: 8300000, guid: ee1fbf51650b70f4aa9d60dab631cffd, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  blasterFire:
+    clips:
+    - {fileID: 8300000, guid: 490681c7255bc0443b9193dce3610dfe, type: 3}
+    volume: 0.656
+    pitchMin: 0.92
+    pitchMax: 1.08
+  scatterBlasterFire:
+    clips:
+    - {fileID: 8300000, guid: dce24383cb945c849b99347ff5bd1a93, type: 3}
+    - {fileID: 8300000, guid: 0b43de685ad98d24a8175bc218440c93, type: 3}
+    volume: 0.717
+    pitchMin: 0.92
+    pitchMax: 1.08
+  plasmaCannonFire:
+    clips:
+    - {fileID: 8300000, guid: 349f806cecc19c840b438ef1f8032d19, type: 3}
+    volume: 0.713
+    pitchMin: 0.92
+    pitchMax: 1.08
+  missileFire:
+    clips:
+    - {fileID: 8300000, guid: b719a8cd5789f5544bbad980e59d64bf, type: 3}
+    volume: 0.287
+    pitchMin: 0.92
+    pitchMax: 1.08
+  ionBladeSwing:
+    clips:
+    - {fileID: 8300000, guid: 9861aa63df1687b43a4835fe98d174b3, type: 3}
+    - {fileID: 8300000, guid: d38a119a68a98004ca7c258a046a2efb, type: 3}
+    volume: 0.706
+    pitchMin: 0.92
+    pitchMax: 1.08
+  ionBladeHit:
+    clips:
+    - {fileID: 8300000, guid: d2681928d6d1a1246bf8860664ec9c17, type: 3}
+    - {fileID: 8300000, guid: ca362c9a811090540b924e2ebf83c0fd, type: 3}
+    - {fileID: 8300000, guid: 44edcfee43e519f4ca82f2891fe14902, type: 3}
+    - {fileID: 8300000, guid: 30840ce6f52c6f34d8f78529e9d570ad, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  boomerangThrow:
+    clips:
+    - {fileID: 8300000, guid: 6cd50f75d83d4b845b3bb8ac5dfb0d00, type: 3}
+    volume: 0.828
+    pitchMin: 0.92
+    pitchMax: 1.08
+  boomerangReturn:
+    clips: []
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  plasmaExplode:
+    clips:
+    - {fileID: 8300000, guid: a9d54757a5abf634c93014c4bf0e7b78, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  missileExplode:
+    clips:
+    - {fileID: 8300000, guid: d3f714026c8ee9347a553c7ddcd4b9c6, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  projectileImpact:
+    clips: []
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  enemyHit:
+    clips:
+    - {fileID: 8300000, guid: 346a669ee7881ca4180badb716443803, type: 3}
+    - {fileID: 8300000, guid: 8b08b65506c8b254eaa5869c88211f57, type: 3}
+    - {fileID: 8300000, guid: d16dc99be45719a49906b48b0178c41f, type: 3}
+    - {fileID: 8300000, guid: 6a9e648d6d225b64d83f8944c24d989b, type: 3}
+    - {fileID: 8300000, guid: 9ca89d9044ecbba4bbb05da0a114b071, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  enemyDeath:
+    clips:
+    - {fileID: 8300000, guid: 36b62bdc707b08841add3f78ccceb5ea, type: 3}
+    - {fileID: 8300000, guid: 3178d4ac18d24d74e88559a586f53f1e, type: 3}
+    - {fileID: 8300000, guid: d3ee80c432320234fa568b626a790a3b, type: 3}
+    - {fileID: 8300000, guid: e3bdf4d21b9b35b458db6438490673ed, type: 3}
+    - {fileID: 8300000, guid: 070209d8a4723e64cab1c2a22e9edf70, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  enemyAttack:
+    clips:
+    - {fileID: 8300000, guid: 6e8709d18e1cf3e459fa080d213d8f62, type: 3}
+    - {fileID: 8300000, guid: 18e5a3f21cf725547aca2c0f903cd2f3, type: 3}
+    - {fileID: 8300000, guid: f5c0e6e887aa1124c92ce3b53a5c223d, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  flyerHum:
+    clips:
+    - {fileID: 8300000, guid: c80729d471beb3b44bccaadb200b2b5f, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  flyerAlert:
+    clips:
+    - {fileID: 8300000, guid: 47e3f3497553c114d90a1234132e0594, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  flyerHit:
+    clips:
+    - {fileID: 8300000, guid: 39a335659a3a5f647a17f9f7480f0d6f, type: 3}
+    - {fileID: 8300000, guid: 27ec0c5381021304983a862274953f76, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  flyerDeath:
+    clips:
+    - {fileID: 8300000, guid: d04218d1ea2421249a9ddb4fb68c79ab, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  flyerShoot:
+    clips:
+    - {fileID: 8300000, guid: a8d151ba8caf16a4dbbd91ca17785c4a, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  chestOpen:
+    clips:
+    - {fileID: 8300000, guid: ae2fb98d32ec68b45a96eeaccd162919, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  chestDeny:
+    clips:
+    - {fileID: 8300000, guid: 8571a47f0f2d8d342ae84f25837ef32d, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  itemPickup:
+    clips:
+    - {fileID: 8300000, guid: 22b5b18cb2567e64a8f1c5dbd53c3b84, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  levelUp:
+    clips:
+    - {fileID: 8300000, guid: 769e4615c8e6c31479f20406fdab715e, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  musicSpace:
+    clips:
+    - {fileID: 8300000, guid: 0739a5d4a411af74db1747e61ec82dca, type: 3}
+    volume: 0.803
+    pitchMin: 0.92
+    pitchMax: 1.08
+  musicGround:
+    clips:
+    - {fileID: 8300000, guid: f26ac888ec0747f408ca304f1fde2a27, type: 3}
+    - {fileID: 8300000, guid: 1150abeff5965de42aeade45a447d3e7, type: 3}
+    - {fileID: 8300000, guid: 2a755063b8b20eb4cafbaf29610cc36f, type: 3}
+    - {fileID: 8300000, guid: 4987c9b064cb59a4984c9a1b2026a309, type: 3}
+    - {fileID: 8300000, guid: c8f6c19771cfaac4dab57110d1b671e1, type: 3}
+    volume: 0.746
+    pitchMin: 0.92
+    pitchMax: 1.08
+  uiClick:
+    clips:
+    - {fileID: 8300000, guid: 7d8df0a313f77d54c942a9c1920f0b00, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  uiHover:
+    clips:
+    - {fileID: 8300000, guid: 1c506ba8603523e4e8cd768f74575844, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  uiConfirm:
+    clips:
+    - {fileID: 8300000, guid: 9e6437b564bfcc14a8ecea6881707e00, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
+  uiDeny:
+    clips:
+    - {fileID: 8300000, guid: 8571a47f0f2d8d342ae84f25837ef32d, type: 3}
+    volume: 1
+    pitchMin: 0.92
+    pitchMax: 1.08
