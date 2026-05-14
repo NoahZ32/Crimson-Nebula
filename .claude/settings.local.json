@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -lh Assets/Scenes/*.unity)",
+      "WebSearch",
+      "WebFetch(domain:megabonk.wiki)",
+      "WebFetch(domain:steamcommunity.com)",
+      "WebFetch(domain:deltiasgaming.com)",
+      "WebFetch(domain:gamerblurb.com)",
+      "WebFetch(domain:megabonk.org)",
+      "WebFetch(domain:amiibodoctor.com)",
+      "WebFetch(domain:riskofrain.fandom.com)",
+      "WebFetch(domain:riskofrain2.fandom.com)",
+      "WebFetch(domain:riskofrain2.wiki.gg)",
+      "WebFetch(domain:gamewith.net)",
+      "Bash(sed \"s|^|C:\\\\Users\\\\njben\\\\Documents\\\\GitHub\\\\devBranch/Assets/HL2_Sound/|\")",
+      "Read(//tmp/**)",
+      "Bash(dir \"C:\\\\Users\\\\njben\\\\Documents\\\\GitHub\\\\devBranch\\\\Assets\\\\ModelsAndAnimations\" /s /b)",
+      "Bash(where unity *)",
+      "Read(//c/Program Files/Unity/Hub/Editor//**)",
+      "Bash(grep -E \"\\\\.cs$\")",
+      "Bash(grep -v \"//\")",
+      "Bash('C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Unity.exe' -quit -batchmode -projectPath C:/Users/njben/Documents/GitHub/devBranch -buildWindows64Player 'C:/Users/njben/Documents/My Games/Crimson Nebula/CrimsonNebula.exe' -logFile 'C:/Users/njben/Documents/My Games/Crimson Nebula/build.log')",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(xargs grep *)"
+    ]
+  }
+}
